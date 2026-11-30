@@ -56,4 +56,4 @@ gem "shoulda-matchers", "~> 7.0", groups: [ :development, :test ]
 gem "redis", "~> 6.1"
 
 # ActiveSupport 8.0 passes `quirks_mode:` to JSON.generate/parse, which json 3.x rejects.
-gem "json", "~> 2.19"
+gem "json", "~> 3.2"
